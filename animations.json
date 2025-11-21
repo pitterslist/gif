@@ -1,6 +1,12 @@
 [
-  { "name": "2 sec", "gifURL": "https://github.com/pitterslist/gif/blob/main/Gif_02s.gif
-", "duration": 2.0 },
-  { "name": "3 sec", "gifURL": "https://github.com/pitterslist/gif/blob/main/Gif_03s.gif", "duration": 3.0 }
+  {
+    "name": "2 sec",
+    "gifURL": "https://raw.githubusercontent.com/pitterslist/gif/main/Gif_02s.gif",
+    "duration": 2.0
+  },
+  {
+    "name": "3 sec",
+    "gifURL": "https://raw.githubusercontent.com/pitterslist/gif/main/Gif_03s.gif",
+    "duration": 3.0
+  }
 ]
-
